@@ -5,12 +5,12 @@
 
 ### 🔌 Hardware & Sensors
 * [[IMU-Sensors]]
-* [[Motor-Controllers]]
+* [[Motors]]
 * [[Microcontrollers]]
+* [[EMG]]
 
 ---
 
 ### 💻 Software & Workflow
 * [[Python-Environment]]
 * [[MATLAB-Simulink]]
-* [[Git-Workflow]]
