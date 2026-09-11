@@ -25,9 +25,4 @@ When adding a resolved issue to any page, copy and paste this exact snippet:
 <details>
 <summary><a href="LINK_TO_SOURCE_OR_#" target="_blank">Short Issue Title / Error Name</a></summary>
 
-**Environment:** (e.g., Ubuntu 22.04, Python 3.10, MATLAB R2023b, Firmware v1.2)
-
-**Symptom / Error Log:**
 ```text
-
-Paste error traceback, terminal messages, or sensor symptoms here
