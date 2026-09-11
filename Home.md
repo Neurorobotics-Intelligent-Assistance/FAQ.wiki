@@ -29,4 +29,5 @@ When adding a resolved issue to any page, copy and paste this exact snippet:
 
 **Symptom / Error Log:**
 ```text
+
 Paste error traceback, terminal messages, or sensor symptoms here
