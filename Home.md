@@ -28,5 +28,4 @@ When adding an entry to any page, copy and fill out this simple template:
 * **Solution:**
   1. Step-by-step instructions or terminal commands to resolve it.
   2. Verified parameter values or code adjustments.
-
----
+  3. etc...
