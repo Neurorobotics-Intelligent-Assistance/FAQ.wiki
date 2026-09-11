@@ -12,5 +12,6 @@
 ---
 
 ### 💻 Software & Workflow
-* [[Python-Environment]]
+* [[Python]]
+* [[Arduino IDE]]
 * [[MATLAB-Simulink]]
