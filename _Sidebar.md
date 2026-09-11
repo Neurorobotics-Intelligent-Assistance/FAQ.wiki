@@ -14,4 +14,3 @@
 ### 💻 Software & Workflow
 * [[Python-Environment]]
 * [[MATLAB-Simulink]]
-* [[prova]]
