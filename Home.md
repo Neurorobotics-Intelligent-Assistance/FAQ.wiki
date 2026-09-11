@@ -1,28 +1,32 @@
+# 📚 Lab Knowledge Base & Troubleshooting Wiki
 
-# Frequently Asked Questions
+Welcome to the official technical troubleshooting portal for our laboratory. 
 
-Welcome to the LAB FAQ wiki!
+Please document recurring bugs and their verified fixes whenever you solve them. Sharing your solutions saves everyone valuable research time!
 
-Please update the following pages with your issues and solutions when possible. This has the potential to save you and your colleagues lots of wasted time!
-
----
-
-## 📌 Standard Rules for Contributions
-
-To keep documentation tidy, unified, and easy to read:
-
-1. **One Page per Device / Category:** Do not mix devices. Create a separate page for each new sensor, motor controller, board, or standalone software tool (e.g., `IMU-Sensors`, `Motor-Controllers`, `Git-Issues`).
-2. **Mandatory Dropdown Format:** Every single troubleshooting entry must use the `<details>` dropdown format.
-3. **Hyperlink the Source:** In the `<summary>` title, provide a link to the external forum, vendor documentation, or relevant GitHub issue whenever possible.
+> **⚠️ Public Space Notice:**  
+> This Wiki is publicly accessible. Never publish API keys, passwords, internal IP addresses, or unreleased research data/paper drafts here.
 
 ---
 
-## 📋 Copy-Paste Template for New Issues
+## 📌 Rules for Adding Solutions
 
-When adding a resolved issue to any page, copy and paste this exact snippet:
+To keep documentation readable and consistent without complex formatting, use standard Markdown:
 
-```html
-<details>
-<summary><a href="LINK_TO_SOURCE_OR_#" target="_blank">Short Issue Title / Error Name</a></summary>
+### 1. One Page Per Device or Tool
+Organize topics by hardware module or software tool (e.g., `IMU-Sensors`, `Motor-Controllers`, `Microcontrollers`). Check the sidebar to locate the relevant page or create a new one if it does not exist.
 
-```text
+### 2. Standard Issue Template
+When adding an entry to any page, copy and fill out this simple template:
+
+```markdown
+### Short Issue Title or Error Name
+
+* **Environment:** (e.g., Simulink, Python, Matlab)
+* **Symptom:** What happened or the exact error message from the terminal.
+* **Root Cause:** Brief explanation of why the failure occurred.
+* **Solution:**
+  1. Step-by-step instructions or terminal commands to resolve it.
+  2. Verified parameter values or code adjustments.
+
+---
