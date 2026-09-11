@@ -13,9 +13,11 @@ Please document recurring bugs and their verified fixes whenever you solve them.
 
 To keep documentation readable and consistent without complex formatting, use standard Markdown:
 
-### 1. One Page Per Device or Tool
-Organize topics by hardware module or software tool (e.g., `IMU-Sensors`, `Motor-Controllers`, `Microcontrollers`). Check the sidebar to locate the relevant page or create a new one if it does not exist.
+1. **Update the Sidebar First:** Open the `_Sidebar` page in your Wiki and add your new page name inside double square brackets under the correct category (e.g., `[[Your-New-Device-Name]]`). Save the sidebar.
+2. **Create the Page:** Once it appears in the sidebar as a link, click on it. GitHub will instantly prompt you to create the new page.
+3. **Use the Standard Template:** Populate the new page using the simple template below.
 
+---
 ### 2. Standard Issue Template
 When adding an entry to any page, copy and fill out this simple template:
 
