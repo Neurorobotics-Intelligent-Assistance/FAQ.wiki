@@ -3,6 +3,6 @@ Matlab and Simulink problem solving
 ---
 
 <details>
-<summary><b>▶ 🛠️ Quanser Troubleshooting</b> (clicca per aprire)</summary>
+<summary><b>▶ 🛠️ Quanser Troubleshooting</b></summary>
 
 <br>
