@@ -17,7 +17,7 @@ bla bla bla
 </details>
 
 <details>
-<summary><b>New Argument/ Errore</b></summary>
+<summary><b>New Argument</b></summary>
 
 fill here
 </details>
