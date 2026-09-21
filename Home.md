@@ -40,7 +40,7 @@ When adding an entry to any page, copy and fill out this simple template:
 ___
 
 
-4. **When creating or populating a new page containing multiple issues, wrap each entry inside a collapsible dropdown (<details>) so the page stays organized. Copy and paste this structure directly into the new page:
+4. **When creating or populating a new page containing multiple issues, wrap each entry inside a collapsible dropdown so the page stays organized. Copy and paste this structure directly into the new page:
 
 ```markdown
 <details>
