@@ -35,3 +35,13 @@ When adding an entry to any page, copy and fill out this simple template:
   1. Step-by-step instructions or terminal commands to resolve it.
   2. Verified parameter values or code adjustments.
   3. etc...
+___
+
+4. **When creating or populating a new page containing multiple issues, wrap each entry inside a collapsible dropdown (<details>) so the page stays organized. Copy and paste this structure directly into the new page:
+
+```markdown
+<details>
+<summary><b>Issue 1: Short Error Name</b></summary>
+...fill here with the description 
+</details>
+
