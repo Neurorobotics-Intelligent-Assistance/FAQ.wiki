@@ -7,7 +7,7 @@ Matlab and Simulink problem solving
 "bla bla bla"
 <br>
 
-
+---
 
 <details>
 <summary><b>EMG streaming</b></summary>
