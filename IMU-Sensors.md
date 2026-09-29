@@ -26,7 +26,9 @@ Depending on your system setup, you might need to adjust the pullups on the SCL 
 You can easily wire this breakout to any microcontroller, we'll be using an Arduino. For another kind of microcontroller, just make sure it has I2C capability, then port the code - it's pretty simple stuff!
 
 1. Connect the assembled BNO055 breakout to an Arduino Uno, follow the wiring diagram.
-<img width="3056" height="2292" alt="image" src="https://github.com/user-attachments/assets/67324b9a-4455-48fe-8c74-4cc0b21b44dd" />
+
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/80b7c71d-b778-402d-b3ca-4759a961c4e1" />
+
 
 2. Connect Vin (red wire, positive) to the power supply, 3-5V is fine. Use the same voltage that the microcontroller logic is based off of. For most Arduinos, that is 5V
 3. Connect GND (black wire, negative) to common power/data ground
