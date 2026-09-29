@@ -1,4 +1,7 @@
 IMU (BNO055) Problems 
+
+<img width="512" height="394" alt="image" src="https://github.com/user-attachments/assets/061fc2e1-2574-4578-a77e-3cceaf24bb13" />
+
 ---
 
 <details>
