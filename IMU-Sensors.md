@@ -8,6 +8,8 @@ Click here to go to: **[Datasheet](https://www.bosch-sensortec.com/media/boschse
 
 </details>
 
+
+
 <details>
 <summary><b>I'm sometimes losing data over I2C, what can I do about this? </b></summary>
 
@@ -17,8 +19,18 @@ Depending on your system setup, you might need to adjust the pullups on the SCL 
 
 </details>
 
-<details>
-<summary><b>Title3</b></summary>
 
-fill here
+
+<details>
+<summary><b>Wiring for microcontrollers</b></summary>
+You can easily wire this breakout to any microcontroller, we'll be using an Arduino. For another kind of microcontroller, just make sure it has I2C capability, then port the code - it's pretty simple stuff!
+
+1. Connect the assembled BNO055 breakout to an Arduino Uno, follow the wiring diagram.
+<img width="3056" height="2292" alt="image" src="https://github.com/user-attachments/assets/67324b9a-4455-48fe-8c74-4cc0b21b44dd" />
+
+2. Connect Vin (red wire, positive) to the power supply, 3-5V is fine. Use the same voltage that the microcontroller logic is based off of. For most Arduinos, that is 5V
+3. Connect GND (black wire, negative) to common power/data ground
+4. Connect the SCL (blue wire) pin to the I2C clock SCL pin on your Arduino. 
+5. Connect the SDA (yellow wire) pin to the I2C data SDA pin on your Arduino.
+
 </details>
