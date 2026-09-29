@@ -57,6 +57,6 @@ The BNO055 can output the following sensor data:
 </details>
 
 <details>
-<summary><b>Data Output</b></summary>
+<summary><b>new</b></summary>
 
-<details>
+</details>
