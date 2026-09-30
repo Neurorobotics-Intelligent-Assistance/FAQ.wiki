@@ -37,6 +37,7 @@ Perform the calibration sequence before every testing session:
 
 </details>
 
+<details>
 <summary><b>Mask Placement & Fitting</b></summary>
 
 * **Sizing & Harness:** Select the proper silicone mask size. Fit the 5-point headgear by tightening the lower jaw straps first, then the top crown straps.
@@ -45,6 +46,7 @@ Perform the calibration sequence before every testing session:
 
 </details>
 
+<details>
 <summary><b>Cleaning & Disinfection</b></summary>
 
 Proper sanitization protects subjects and prevents hardware damage:
