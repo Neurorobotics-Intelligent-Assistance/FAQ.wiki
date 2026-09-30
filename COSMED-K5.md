@@ -14,9 +14,7 @@
 
 
 <details>
-<summary><b>Operatin
-[da7480cfd987409d102f40f22c6c3417b9fdcbfd.pdf](https://github.com/user-attachments/files/32846245/da7480cfd987409d102f40f22c6c3417b9fdcbfd.pdf)
-g Modes: Breath-by-Breath vs. Mixing Chamber</b></summary>
+<summary><b>Operating Modes: Breath-by-Breath vs. Mixing Chamber</b></summary>
 
 * **Breath-by-Breath (BxB):**
   * **How it works:** Analyzes gas concentration and volume continuously for each individual breath.
@@ -70,5 +68,9 @@ Proper sanitization protects subjects and prevents hardware damage:
 </details>
 
 
+<details>
+<summary><b>User Manual</b></summary>
+[**Click here**](https://www.cleancss.com/user-manuals/SN7/-COSMED-K5)
+</details>
 
 
