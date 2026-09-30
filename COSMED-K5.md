@@ -70,7 +70,8 @@ Proper sanitization protects subjects and prevents hardware damage:
 
 <details>
 <summary><b>User Manual</b></summary>
-Click here to go to: [**Manual**](https://www.cleancss.com/user-manuals/SN7/-COSMED-K5)
+
+Click here to go to the: [**Manual**](https://www.cleancss.com/user-manuals/SN7/-COSMED-K5)
 
 </details>
 
