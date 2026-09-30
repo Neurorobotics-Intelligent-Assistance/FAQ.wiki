@@ -1,7 +1,6 @@
 # Quick Setup & Operating Guide
 ---
-<img width="1000" height="652" alt="image" src="https://github.com/user-attachments/assets/11900721-d6fb-44cb-a789-6434de01e5b0" />
----
+<img width="500" height="325" alt="image" src="https://github.com/user-attachments/assets/11900721-d6fb-44cb-a789-6434de01e5b0" />
 
 <details>
 <summary><b>Startup & Sensor Warm-Up</b></summary>
@@ -15,7 +14,9 @@
 
 
 <details>
-<summary><b>Operating Modes: Breath-by-Breath vs. Mixing Chamber</b></summary>
+<summary><b>Operatin
+[da7480cfd987409d102f40f22c6c3417b9fdcbfd.pdf](https://github.com/user-attachments/files/32846245/da7480cfd987409d102f40f22c6c3417b9fdcbfd.pdf)
+g Modes: Breath-by-Breath vs. Mixing Chamber</b></summary>
 
 * **Breath-by-Breath (BxB):**
   * **How it works:** Analyzes gas concentration and volume continuously for each individual breath.
