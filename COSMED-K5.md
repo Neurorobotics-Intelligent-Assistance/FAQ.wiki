@@ -1,5 +1,6 @@
 # Quick Setup & Operating Guide
-
+---
+<img width="1000" height="652" alt="image" src="https://github.com/user-attachments/assets/11900721-d6fb-44cb-a789-6434de01e5b0" />
 ---
 
 <details>
