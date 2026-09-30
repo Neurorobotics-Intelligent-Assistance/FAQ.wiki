@@ -75,4 +75,12 @@ Click here to go to the: [**Manual**](https://www.cleancss.com/user-manuals/SN7/
 
 </details>
 
+<details>
+<summary><b>Video Tutorial</b></summary>
+
+Click here to go to the video tutorial: [**Calibration**](https://youtu.be/ef56fWEKwCw?si=X9BX6vjk0zKrU5Rc)
+
+</details>
+
+
 
